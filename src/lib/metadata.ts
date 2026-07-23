@@ -11,7 +11,7 @@ export function createMetadata(override: Partial<Metadata>): Metadata {
       title: override.title as string,
       description: override.description ?? '',
       url: '/',
-      siteName: 'Hackathon Documentation',
+      siteName: 'Documentación de la Hackatón',
       ...override.openGraph,
     },
     twitter: {
