@@ -1,0 +1,32 @@
+---
+title: Git
+description: Configura Git en tu máquina local
+---
+
+## Instalación
+
+<Steps>
+  <Step>
+    <h4>Descargar e instalar</h4>
+    Descarga Git desde [git-scm.com](https://git-scm.com) e instálalo.
+  </Step>
+  <Step>
+    <h4>Configurar identidad</h4>
+
+    ```bash
+    git config --global user.name "Tu Nombre"
+    git config --global user.email "tu@email.com"
+    ```
+
+  </Step>
+  <Step>
+    <h4>Verificar instalación</h4>
+
+    ```bash
+    git --version
+    ```
+
+  </Step>
+</Steps>
+
+<Warning>No olvides configurar tu identidad antes del primer commit.</Warning>
