@@ -10,13 +10,20 @@ export default function Layout({ children }: { children: ReactNode }) {
       nav={{
         title: (
           <div className="flex items-center gap-2">
-            <Image
-              src="/images/logo-desnea-155x38px.png"
-              alt="Desarrollos NEA"
-              width={100}
-              height={24}
-              className="object-contain"
-            />
+            <div className="relative w-[100px] h-[24px]">
+              <Image
+                src="/images/logotipo abreviado.png"
+                alt="Desarrollos NEA"
+                fill
+                className="object-contain dark:hidden"
+              />
+              <Image
+                src="/images/logo-desnea-155x38px.png"
+                alt="Desarrollos NEA"
+                fill
+                className="object-contain hidden dark:block"
+              />
+            </div>
             <span className="text-sm font-medium text-fd-muted-foreground hidden sm:inline">
               Docs
             </span>

@@ -5,13 +5,13 @@
 @theme inline {
   --default-font-family: var(--font-sans);
   --default-mono-font-family: var(--font-mono);
-  --color-fd-primary: #272461;
-  --color-fd-primary-foreground: #fff;
-  --color-fd-ring: #272461;
+  --color-fd-primary: oklch(0.75 0.18 130);
+  --color-fd-primary-foreground: oklch(0.15 0.05 250);
+  --color-fd-ring: oklch(0.75 0.18 130);
 }
 
 .dark {
-  --color-fd-primary: #818cf8;
-  --color-fd-primary-foreground: #0a0a0a;
-  --color-fd-ring: #818cf8;
+  --color-fd-primary: oklch(0.75 0.18 130);
+  --color-fd-primary-foreground: oklch(0.15 0.05 250);
+  --color-fd-ring: oklch(0.75 0.18 130);
 }

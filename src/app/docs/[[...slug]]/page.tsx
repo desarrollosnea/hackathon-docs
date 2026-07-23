@@ -5,13 +5,27 @@ import {
   DocsBody,
   DocsTitle,
   DocsDescription,
+  PageFooter,
+  EditOnGitHub,
 } from 'fumadocs-ui/layouts/docs/page'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import { getMDXComponents } from '@/components/mdx'
+import { findSiblings, type Node } from 'fumadocs-core/page-tree'
 
 interface PageProps {
   params: Promise<{ slug?: string[] }>
+}
+
+function toItem(node: Node): { name: string; description?: string; url: string } | undefined {
+  if (node.type === 'separator') return
+  if (node.type === 'folder') {
+    if (!node.index) return
+    return { name: String(node.index.name), description: node.index.description ? String(node.index.description) : undefined, url: node.index.url }
+  }
+  if (node.type === 'page') {
+    return { name: String(node.name), description: node.description ? String(node.description) : undefined, url: node.url }
+  }
 }
 
 export default async function Page(props: PageProps) {
@@ -20,6 +34,7 @@ export default async function Page(props: PageProps) {
   if (!page) notFound()
 
   const { body: Mdx, toc } = page.data
+  const [prev, next] = findSiblings(source.getPageTree(), page.url)
 
   return (
     <DocsPage toc={toc}>
@@ -30,6 +45,10 @@ export default async function Page(props: PageProps) {
       <DocsBody>
         <Mdx components={getMDXComponents()} />
       </DocsBody>
+      <PageFooter items={{ previous: prev ? toItem(prev) : undefined, next: next ? toItem(next) : undefined }} />
+      <EditOnGitHub href={`https://github.com/example/hackathon-docs/edit/main/content/${page.path}`}>
+        Editar esta página en GitHub
+      </EditOnGitHub>
     </DocsPage>
   )
 }

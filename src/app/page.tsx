@@ -33,17 +33,32 @@ export default function Home() {
   return (
     <main className="flex flex-1 flex-col">
       <section className="relative flex flex-col items-center justify-center px-6 pt-28 pb-20 text-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-fd-primary/5 to-transparent pointer-events-none" />
+        <Image
+          src="/images/Fondo.jpg"
+          alt=""
+          fill
+          className="object-cover opacity-[0.03] dark:opacity-[0.06] pointer-events-none"
+          priority
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-fd-background via-transparent to-fd-background pointer-events-none" />
         <div className="relative">
-          <Image
-            src="/images/logotipo+slogan.png"
-            alt="Desarrollos NEA"
-            width={320}
-            height={100}
-            className="mb-8 mx-auto"
-            priority
-          />
-          <h1 className="mb-3 text-4xl font-bold tracking-tight text-fd-primary sm:text-5xl">
+          <div className="relative mb-8 mx-auto w-[320px] h-[100px]">
+            <Image
+              src="/images/logotipo abreviado.png"
+              alt="Desarrollos NEA"
+              fill
+              className="object-contain dark:hidden"
+              priority
+            />
+            <Image
+              src="/images/logo-desnea-155x38px.png"
+              alt="Desarrollos NEA"
+              fill
+              className="object-contain hidden dark:block"
+              priority
+            />
+          </div>
+          <h1 className="mb-3 text-4xl font-bold tracking-tight text-fd-foreground sm:text-5xl">
             Hackathon Documentation
           </h1>
           <p className="mb-8 max-w-2xl text-lg text-fd-muted-foreground">
@@ -70,7 +85,7 @@ export default function Home() {
 
       <section className="border-t px-6 py-16">
         <div className="mx-auto max-w-3xl text-center">
-          <h2 className="mb-4 text-2xl font-semibold text-fd-primary">
+          <h2 className="mb-4 text-2xl font-semibold text-fd-foreground">
             ¿Por qué esta documentación?
           </h2>
           <p className="text-fd-muted-foreground">
@@ -79,6 +94,23 @@ export default function Home() {
             Evita problemas técnicos durante el evento con instrucciones claras y
             actualizadas.
           </p>
+          <div className="mt-8 flex items-center justify-center gap-6 text-sm text-fd-muted-foreground">
+            <span>Organizado por</span>
+            <div className="relative w-[100px] h-[24px]">
+              <Image
+                src="/images/logotipo abreviado.png"
+                alt="Desarrollos NEA"
+                fill
+                className="object-contain opacity-60 dark:hidden"
+              />
+              <Image
+                src="/images/logo-desnea-155x38px.png"
+                alt="Desarrollos NEA"
+                fill
+                className="object-contain opacity-60 hidden dark:block"
+              />
+            </div>
+          </div>
         </div>
       </section>
     </main>
