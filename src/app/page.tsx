@@ -6,7 +6,7 @@ const categories = [
   {
     icon: '🚀',
     title: 'Primeros pasos',
-    description: 'Guías para comenzar con GitHub, Git, VS Code y Cursor.',
+    description: 'Guías para comenzar con GitHub, Git, IDEs, CLIs.',
     href: '/docs/getting-started/github',
   },
   {
@@ -32,7 +32,7 @@ const categories = [
 export default function Home() {
   return (
     <main className="flex flex-1 flex-col">
-      <section className="relative flex flex-col items-center justify-center px-6 pt-28 pb-20 text-center overflow-hidden">
+      <section className="relative flex flex-col items-center justify-center px-6 pt-08 pb-20 text-center overflow-hidden">
         <Image
           src="/images/Fondo.jpg"
           alt=""
@@ -42,16 +42,16 @@ export default function Home() {
         />
         <div className="absolute inset-0 bg-gradient-to-b from-fd-background via-transparent to-fd-background pointer-events-none" />
         <div className="relative">
-          <div className="relative mb-8 mx-auto w-[320px] h-[100px]">
+          <div className="relative mb-8 mx-auto w-[520px] h-[300px]">
             <Image
-              src="/images/logotipo abreviado.png"
+              src="/images/DN-Header-light.png"
               alt="Desarrollos NEA"
               fill
               className="object-contain dark:hidden"
               priority
             />
             <Image
-              src="/images/logo-desnea-155x38px.png"
+              src="/images/DN-Header-dark.png"
               alt="Desarrollos NEA"
               fill
               className="object-contain hidden dark:block"
@@ -59,10 +59,10 @@ export default function Home() {
             />
           </div>
           <h1 className="mb-3 text-4xl font-bold tracking-tight text-fd-foreground sm:text-5xl">
-            Hackathon Documentation
+            Documentación de la Hackatón
           </h1>
           <p className="mb-8 max-w-2xl text-lg text-fd-muted-foreground">
-            Toda la documentación necesaria para comenzar el hackathon.
+            Toda la documentación necesaria para comenzar la Hackatón.
           </p>
           <Link
             href="/docs/getting-started/github"
@@ -89,13 +89,18 @@ export default function Home() {
             ¿Por qué esta documentación?
           </h2>
           <p className="text-fd-muted-foreground">
-            Aquí centralizamos todas las guías, herramientas y recursos necesarios para que
-            puedas concentrarte en construir tu proyecto sin perder tiempo en configuraciones.
+            Aquí centralizamos todas las guías, herramientas y recursos que fuimos brindando para que
+            puedas concentrarte en construir tu proyecto lo más rápido posible.
+          </p>
+          <p className="text-fd-muted-foreground">
             Evita problemas técnicos durante el evento con instrucciones claras y
             actualizadas.
           </p>
+          <p className="text-fd-muted-foreground">
+            Ante cualquier duda, los mentores están para ayudarte.
+          </p>
           <div className="mt-8 flex items-center justify-center gap-6 text-sm text-fd-muted-foreground">
-            <span>Organizado por</span>
+            <span>Somos Sponsor de la Hackatón</span>
             <div className="relative w-[100px] h-[24px]">
               <Image
                 src="/images/logotipo abreviado.png"

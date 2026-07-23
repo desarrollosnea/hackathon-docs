@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const baseUrl =
-  process.env.NEXT_PUBLIC_BASE_URL || 'https://example.github.io/hackathon-docs'
+  process.env.NEXT_PUBLIC_BASE_URL || 'https://desarrollosnea.github.io/hackathon-docs'
 
 export function createMetadata(override: Partial<Metadata>): Metadata {
   return {

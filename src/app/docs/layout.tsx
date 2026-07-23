@@ -33,7 +33,7 @@ export default function Layout({ children }: { children: ReactNode }) {
       sidebar={{
         defaultOpenLevel: 0,
       }}
-      githubUrl="https://github.com/example/hackathon-docs"
+      githubUrl="https://github.com/desarrollosnea/hackathon-docs"
     >
       {children}
     </DocsLayout>

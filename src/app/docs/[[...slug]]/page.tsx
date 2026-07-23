@@ -46,7 +46,7 @@ export default async function Page(props: PageProps) {
         <Mdx components={getMDXComponents()} />
       </DocsBody>
       <PageFooter items={{ previous: prev ? toItem(prev) : undefined, next: next ? toItem(next) : undefined }} />
-      <EditOnGitHub href={`https://github.com/example/hackathon-docs/edit/main/content/${page.path}`}>
+      <EditOnGitHub href={`https://github.com/desarrollosnea/hackathon-docs/edit/main/content/${page.path}`}>
         Editar esta página en GitHub
       </EditOnGitHub>
     </DocsPage>

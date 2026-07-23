@@ -18,9 +18,9 @@ const mono = Geist_Mono({
 export const metadata: Metadata = createMetadata({
   title: {
     template: '%s | Hackathon',
-    default: 'Hackathon Documentation',
+    default: 'Nuestra documentación para la Hackatón',
   },
-  description: 'Toda la documentación necesaria para comenzar el hackathon.',
+  description: 'Toda la documentación necesaria para comenzar el hackatón.',
   metadataBase: new URL(baseUrl),
 })
 
