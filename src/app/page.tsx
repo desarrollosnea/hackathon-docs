@@ -99,23 +99,6 @@ export default function Home() {
           <p className="text-fd-muted-foreground">
             Ante cualquier duda, los mentores están para ayudarte.
           </p>
-          <div className="mt-8 flex items-center justify-center gap-6 text-sm text-fd-muted-foreground">
-            <span>Somos Sponsor de la Hackatón</span>
-            <div className="relative w-[100px] h-[24px]">
-              <Image
-                src="/images/logotipo abreviado.png"
-                alt="Desarrollos NEA"
-                fill
-                className="object-contain opacity-60 dark:hidden"
-              />
-              <Image
-                src="/images/logo-desnea-155x38px.png"
-                alt="Desarrollos NEA"
-                fill
-                className="object-contain opacity-60 hidden dark:block"
-              />
-            </div>
-          </div>
         </div>
       </section>
     </main>

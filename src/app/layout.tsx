@@ -3,6 +3,7 @@ import type { Viewport, Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { RootProvider } from 'fumadocs-ui/provider/next'
 import { baseUrl, createMetadata } from '@/lib/metadata'
+import { Footer } from '@/components/footer'
 import './globals.css'
 
 const geist = Geist({
@@ -39,6 +40,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <RootProvider>
           {children}
         </RootProvider>
+        <Footer />
       </body>
     </html>
   )
