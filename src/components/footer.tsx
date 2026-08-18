@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import packageJson from '../../package.json'
+import { asset } from '@/lib/metadata'
 
 const version = packageJson.version ?? '0.0.0'
 
@@ -15,13 +16,13 @@ export function Footer() {
         >
           <div className="relative w-[100px] h-[24px] shrink-0">
             <Image
-              src="/images/logotipo abreviado.png"
+              src={asset('/images/logotipo abreviado.png')}
               alt="Desarrollos NEA"
               fill
               className="object-contain dark:hidden"
             />
             <Image
-              src="/images/logo-desnea-155x38px.png"
+              src={asset('/images/logo-desnea-155x38px.png')}
               alt="Desarrollos NEA"
               fill
               className="object-contain hidden dark:block"

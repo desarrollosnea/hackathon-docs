@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 import type { Viewport, Metadata } from 'next'
 import { Geist, Geist_Mono } from 'next/font/google'
 import { RootProvider } from 'fumadocs-ui/provider/next'
-import { baseUrl, createMetadata } from '@/lib/metadata'
+import { baseUrl, asset, createMetadata } from '@/lib/metadata'
 import { Footer } from '@/components/footer'
 import './globals.css'
 
@@ -23,7 +23,7 @@ export const metadata: Metadata = createMetadata({
   },
   description: 'Toda la documentación necesaria para comenzar el hackathon.',
   metadataBase: new URL(baseUrl),
-  icons: [{ url: '/images/favicon.png', sizes: 'any', type: 'image/png' }],
+  icons: [{ url: asset('/images/favicon.png'), sizes: 'any', type: 'image/png' }],
 })
 
 export const viewport: Viewport = {

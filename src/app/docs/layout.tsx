@@ -2,6 +2,7 @@ import type { ReactNode } from 'react'
 import Image from 'next/image'
 import { DocsLayout } from 'fumadocs-ui/layouts/docs'
 import { source } from '@/lib/source'
+import { asset } from '@/lib/metadata'
 
 export default function Layout({ children }: { children: ReactNode }) {
   return (
@@ -12,13 +13,13 @@ export default function Layout({ children }: { children: ReactNode }) {
           <div className="flex items-center gap-2">
             <div className="relative w-[100px] h-[24px]">
               <Image
-                src="/images/logotipo abreviado.png"
+                src={asset('/images/logotipo abreviado.png')}
                 alt="Desarrollos NEA"
                 fill
                 className="object-contain dark:hidden"
               />
               <Image
-                src="/images/logo-desnea-155x38px.png"
+                src={asset('/images/logo-desnea-155x38px.png')}
                 alt="Desarrollos NEA"
                 fill
                 className="object-contain hidden dark:block"

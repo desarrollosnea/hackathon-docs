@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Link from 'fumadocs-core/link'
 import { Card, Cards } from 'fumadocs-ui/components/card'
+import { asset } from '@/lib/metadata'
 
 const categories = [
   {
@@ -37,14 +38,14 @@ export default function Home() {
         <div className="relative">
           <div className="relative mb-8 mx-auto w-[520px] h-[300px]">
             <Image
-              src="/images/DN-Header-light.png"
+              src={asset('/images/DN-Header-light.png')}
               alt="Desarrollos NEA"
               fill
               className="object-contain dark:hidden"
               priority
             />
             <Image
-              src="/images/DN-Header-dark.png"
+              src={asset('/images/DN-Header-dark.png')}
               alt="Desarrollos NEA"
               fill
               className="object-contain hidden dark:block"
