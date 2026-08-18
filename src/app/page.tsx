@@ -33,13 +33,6 @@ export default function Home() {
   return (
     <main className="flex flex-1 flex-col">
       <section className="relative flex flex-col items-center justify-center px-6 pt-08 pb-20 text-center overflow-hidden">
-        <Image
-          src="/images/Fondo.jpg"
-          alt=""
-          fill
-          className="object-cover opacity-[0.03] dark:opacity-[0.06] pointer-events-none"
-          priority
-        />
         <div className="absolute inset-0 bg-gradient-to-b from-fd-background via-transparent to-fd-background pointer-events-none" />
         <div className="relative">
           <div className="relative mb-8 mx-auto w-[520px] h-[300px]">
