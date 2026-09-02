@@ -1,0 +1,45 @@
+---
+title: Configurar API KEYS
+description: Configura las api keys para acceder a los modelos de IA
+---
+
+## Configurar API Key
+
+OpenCode CLI:
+Para configurar el uso de OpenRouter en OpenCode, sigan los siguientes pasos:
+- Abre una terminal, escribe opencode 
+- escribe /connect y elige la opción connect provider
+- Escribe OpenRouter y eligelo con ENTER
+- En la ventana API Key que apareció, pega la API key de OpenRouter y dar ENTER
+- En la ventana que acaba de aparecer (OpenRouter) elegir el modelo que deseen
+- Para cambiar de modelo escriban /models y elijan (con sabiduría) el que deseen
+
+Cursor:
+Configurar los ajustes en Cursor
+- Abre Cursor y haz clic en el ícono de Settings (engranaje) en la esquina superior derecha.
+- En el menú lateral izquierdo, selecciona Models.
+- Desplázate hacia abajo hasta encontrar la sección API Keys y expándela.
+- Activa la opción OpenAI API Key y pega tu clave API de OpenRouter (debería empezar con sk-or-...).
+Muy importante: Activa la opción Override OpenAI Base URL (anular URL base de OpenAI) y escribe exactamente lo siguiente en el campo de texto:https://openrouter.ai/api/v1/cursor 
+
+VSCode:
+1. Instalar Cline
+- Abre VS Code.
+- Ve a Extensions (Ctrl + Shift + X).
+- Busca Cline.
+- Instálalo.
+2. Abrir Cline
+- Haz clic en el icono de Cline en la barra lateral.
+- Abre Settings (⚙️ dentro del panel de Cline).
+3. Configurar OpenRouter
+Tienes dos posibilidades:
+
+- Opción A — La más simple: proveedor nativo OpenRouter
+- API Provider: OpenRouter
+- API Key: pega tu clave: sk-or-...
+- Model: elige el modelo que quieras.
+
+Cline obtiene automáticamente la lista de modelos disponibles desde OpenRouter.
+
+
+<Warning>Nunca compartas tu API Key. No la subas a GitHub.</Warning>

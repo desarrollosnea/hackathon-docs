@@ -1,3 +1,3 @@
 {
-  "pages": ["openrouter", "prompts", "models"]
+  "pages": ["openrouter", "configurar-api-keys", "prompts", "models"]
 }
